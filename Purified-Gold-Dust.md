@@ -4,6 +4,10 @@
 
 Purified Gold Dust is a high-grade auric refinement obtained by dissolving and extracting raw gold ore with chemical solvents.
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/purified_gold_dust.png" width="48" style="image-rendering: pixelated;">
+</div>
+
 ## Acquisition
 
 Purified Gold Dust is synthesized in a heated **[Crucible](Crucible)**:
@@ -14,4 +18,4 @@ Purified Gold Dust is synthesized in a heated **[Crucible](Crucible)**:
 
 ## Uses
 
-Purified Gold Dust serves as a potent catalyst in advanced alchemical reactions and high-yield metallurgy.
+* Used as an input in **[Brass Ingot](Brass-Ingot)** crucible metallurgy.

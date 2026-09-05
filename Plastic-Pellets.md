@@ -14,7 +14,7 @@ Synthesized in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Crucible](Crucible)** | 1x Coal + 1x [Sulfuric Acid](Sulfuric-Acid) | 25 to 120 Heat | 10s (200t) | **2x Plastic Pellets** + 1x Reinforced Bottle |
+| **[Crucible](Crucible)** | 1x [Creosote Oil](Creosote-Oil) + 1x [Sulfuric Acid](Sulfuric-Acid) | 20 to 1500 Heat | 10s (200t) | **4x Plastic Pellets** |
 
 ---
 

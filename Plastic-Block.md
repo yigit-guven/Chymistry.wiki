@@ -16,6 +16,6 @@
 ## Manufacturing
 
 1. **Synthesize Pellets**:
-   * Synthesize **[Plastic Pellets](Plastic-Pellets)** in a **[Crucible](Crucible)** by reacting 1x Coal with 1x [Sulfuric Acid](Sulfuric-Acid) between 25 to 120 Heat.
+   * Synthesize **[Plastic Pellets](Plastic-Pellets)** in a **[Crucible](Crucible)** by reacting 1x [Creosote Oil](Creosote-Oil) with 1x [Sulfuric Acid](Sulfuric-Acid) between 20 to 1500 Heat.
 2. **Thermal Extrusion**:
    * Smelt or blast **[Plastic Pellets](Plastic-Pellets)** in a Furnace or Blast Furnace to form the consolidated **Plastic Block**.

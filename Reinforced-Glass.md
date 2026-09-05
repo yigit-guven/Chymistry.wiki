@@ -1,6 +1,6 @@
 # Reinforced Glass
 
-**Reinforced Glass** is an explosion-resistant, chemically inert structural glass imbued with powdered iron.
+**Reinforced Glass** is an explosion-resistant, chemically inert structural glass vitrified from quicklime, ash, and sand.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/reinforced_glass_bottle.png" width="48" style="image-rendering: pixelated;">
@@ -32,5 +32,5 @@ Standard glass bottles shatter or dissolve when exposed to strong mineral acids 
 
 | Station | Inputs | Temperature / Grid | Output |
 | :--- | :--- | :---: | :--- |
-| **[Crucible](Crucible)** | 1x Glass + 1x [Iron Dust](Iron-Dust) | 30 to 180 Heat (10s) | **1x Reinforced Glass** |
+| **[Crucible](Crucible)** | 1x [Quicklime](Quicklime) + 1x [Ash](Ash) + 1x Sand | 20 to 1500 Heat (10s) | **1x Reinforced Glass** |
 | **Crafting Table** | 3x Reinforced Glass (V-shape) | Standard 3x3 | **3x Reinforced Glass Bottle** |

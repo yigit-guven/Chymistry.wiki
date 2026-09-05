@@ -14,7 +14,7 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Sea Salt](Sea-Salt) + 1x [Elixir of Vitriol](Elixir-of-Vitriol) | 10s (200t) | **1x Hydrochloric Acid Bottle** |
+| **[Alembic](Alembic)** | 1x [Sulfuric Acid](Sulfuric-Acid) + 1x [Sea Salt](Sea-Salt) | 10s (200t) | **1x Hydrochloric Acid Bottle** |
 
 ---
 

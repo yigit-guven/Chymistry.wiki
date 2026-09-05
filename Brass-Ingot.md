@@ -14,4 +14,10 @@ Formulated in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Crucible](Crucible)** | 1x [Copper Dust](Copper-Dust) + 1x Raw Iron | 20 to 120 Heat | 10s (200t) | **2x Brass Ingot** |
+| **[Crucible](Crucible)** | 1x [Purified Gold Dust](Purified-Gold-Dust) + 1x [Copper Dust](Copper-Dust) | 20 to 1500 Heat | 10s (200t) | **2x Brass Ingot** |
+
+---
+
+## Overview
+
+Currently, the Brass Ingot has no further crafting uses in the mod.

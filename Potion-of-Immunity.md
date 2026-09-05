@@ -22,4 +22,4 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Elixir of Vitriol](Elixir-of-Vitriol) + 1x Glistering Melon Slice + 1x Golden Apple | 15s (300t) | **1x Potion of Immunity** (In Glass Bottle) |
+| **[Alembic](Alembic)** | 1x [Soap](Soap) | 10s (200t) | **1x Potion of Immunity** (In Glass Bottle) |

@@ -20,6 +20,5 @@ Smelting a **[Sea Water Bucket](Sea-Water-Bucket)** in a standard Furnace yields
 
 ## Uses
 
-* **[Hydrochloric Acid](Hydrochloric-Acid)**: Distilled in an **[Alembic](Alembic)** with [Elixir of Vitriol](Elixir-of-Vitriol).
-* **[Disinfectant](Disinfectant)**: Distilled with Alcohol and Quicklime.
-* **[Storm Powder](Storm-Powder)**: Pulverized in a **[Mortar](Mortar)** alongside Niter Dust.
+* **[Hydrochloric Acid](Hydrochloric-Acid)**: Distilled in an **[Alembic](Alembic)** with [Sulfuric Acid](Sulfuric-Acid).
+* **[Storm Powder](Storm-Powder)**: Pulverized in a **[Mortar](Mortar)** alongside [Niter Dust](Niter-Dust).

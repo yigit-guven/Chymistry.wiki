@@ -14,7 +14,7 @@ Synthesized in a **[Crucible](Crucible)** inside a [Reinforced Glass Bottle](Rei
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Crucible](Crucible)** | 1x [Nitric Acid](Nitric-Acid) + 1x [Hydrochloric Acid](Hydrochloric-Acid) + 1x Reinforced Bottle | 20 to 80 Heat | 10s (200t) | **1x Gold Solvent Bottle** |
+| **[Crucible](Crucible)** | 3x [Hydrochloric Acid](Hydrochloric-Acid) + 1x [Nitric Acid](Nitric-Acid) + 1x [Reinforced Bottle](Reinforced-Glass-Bottle) | 20 to 1500 Heat | 10s (200t) | **1x Gold Solvent Bottle** |
 
 ---
 

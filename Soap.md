@@ -19,6 +19,7 @@
 
 * **In-World**: Right-click any placed dyed block (Wool, Concrete, Terracotta, Glass, Shulker Boxes, Candles) to bleach it directly.
 * **Crafting**: Place Soap and any dyed item into a crafting grid to extract the bleached item while preserving the soap (minus 1 durability).
+* **[Potion of Immunity](Potion-of-Immunity)**: Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle to brew the Potion of Immunity.
 
 ---
 
@@ -28,4 +29,4 @@ Saponified in a heated **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Crucible](Crucible)** | 1x [Animal Fat](Animal-Fat) + 1x [Quicklime](Quicklime) + 1x Water Bucket | 10 to 60 Heat | 5s (100t) | **1x Soap** + 1x Bucket |
+| **[Crucible](Crucible)** | 2x [Animal Fat](Animal-Fat) + 2x [Ash](Ash) | 20 to 1500 Heat | 10s (200t) | **2x Soap** |

@@ -20,8 +20,8 @@
 
 ## Synthesis
 
-Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle:
+Distilled in an **[Alembic](Alembic)** with an adjacent [Tinted Glass Bottle](Tinted-Glass-Bottle):
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Ash](Ash) + 1x [Sulfuric Acid](Sulfuric-Acid) + 1x Poisonous Potato | 10s (200t) | **1x Defoliant Potion** |
+| **[Alembic](Alembic)** | 1x Water Potion + 1x [Sulfuric Acid](Sulfuric-Acid) + 1x Spider Eye | 10s (200t) | **1x Defoliant Potion** (In Tinted Bottle) |

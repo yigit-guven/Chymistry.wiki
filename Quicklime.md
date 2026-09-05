@@ -30,3 +30,10 @@ Quicklime can be stonecut or crafted into structural variants:
 ### Quicklime Wall (`chymistry:quicklime_wall`)
 ![Quicklime Wall Recipe](images/recipe_quicklime_wall.png)
 ![Quicklime Wall Stonecutting](images/recipe_quicklime_wall_stonecutting.png)
+
+---
+
+## Uses
+
+* **[Blast-Proof Cement](Blast-Proof-Cement)**: Combined with Sand and a Water Bucket in crafting grids or heated Crucibles.
+* **[Reinforced Glass](Reinforced-Glass)**: Vitrified with [Ash](Ash) and Sand in a heated **[Crucible](Crucible)**.

@@ -12,12 +12,13 @@
 
 Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle:
 
-| Station | Inputs | Time | Output |
-| :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 4x Sweet Berries | 10s (200t) | **1x Berry Essence** (In Glass Bottle) |
+| Station | Inputs | Time | Output | Solid Byproduct |
+| :--- | :--- | :---: | :--- | :--- |
+| **[Alembic](Alembic)** | 1x Sweet Berries | 10s (200t) | **1x Berry Essence** (In Glass Bottle) | 1x [Ash](Ash) |
 
 ---
 
 ## Uses
 
-* **[Vigor Potion](Vigor-Potion)**: Distilled in an **[Alembic](Alembic)** alongside a Honey Bottle and Golden Carrot to brew the potent Vigor health-regenerating elixir.
+* **[Alcohol Bottle](Alcohol-Bottle)**: Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle to produce refined alchemical alcohol.
+* **[Vigor Potion](Vigor-Potion)**: Distilled in an **[Alembic](Alembic)** alongside an Alcohol Bottle into a Tinted Glass Bottle.

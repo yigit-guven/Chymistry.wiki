@@ -27,4 +27,4 @@ Synthesized in an **[Alembic](Alembic)**:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x Rotten Flesh + 1x Spider Eye + 1x [Niter Dust](Niter-Dust) + 1x Gunpowder | 15s (300t) | **1x Repellent Base** |
+| **[Alembic](Alembic)** | 1x [Alcohol Bottle](Alcohol-Bottle) + 1x Ghast Tear + 1x Nether Wart | 10s (200t) | **1x Repellent Base** |

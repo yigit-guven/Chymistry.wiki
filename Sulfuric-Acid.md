@@ -20,6 +20,10 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle:
 
 ## Uses
 
-* **[Plastic Pellets](Plastic-Pellets)**: Reacted with Coal in a **[Crucible](Crucible)**.
-* **[Liquid Explosive](Explosive-Liquid)**: Distilled with [Nitric Acid](Nitric-Acid) and Gunpowder in an **[Alembic](Alembic)**.
-* **[Defoliant Potion](Defoliant-Potion)**: Distilled with Ash and a Poisonous Potato in an **[Alembic](Alembic)**.
+* **[Hydrochloric Acid](Hydrochloric-Acid)** & **[Nitric Acid](Nitric-Acid)**: Serves as the primary mineral acid precursor for alembic acid synthesis.
+* **[Plastic Pellets](Plastic-Pellets)**: Reacted with [Creosote Oil](Creosote-Oil) in a **[Crucible](Crucible)**.
+* **Leather**: Tans rotten flesh into leather in a **[Crucible](Crucible)**.
+* **[Elixir of Vitriol](Elixir-of-Vitriol)**: Formulated with herbs and an [Alcohol Bottle](Alcohol-Bottle) in a **[Crucible](Crucible)**.
+* **[Liquid Explosive](Explosive-Liquid)**: Distilled with [Nitric Acid](Nitric-Acid) and [Animal Fat](Animal-Fat) in an **[Alembic](Alembic)**.
+* **[Phosphorus](Phosphorus)**: Distilled with Bone Meal in an **[Alembic](Alembic)**.
+* **[Defoliant Potion](Defoliant-Potion)**: Distilled with a Water Potion and a Spider Eye in an **[Alembic](Alembic)**.

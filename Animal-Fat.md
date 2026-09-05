@@ -10,11 +10,13 @@ Animal Fat is acquired by processing animal meats or monster flesh in a **[Morta
 
 | Input | Output | Presses | Speed |
 | :--- | :--- | :---: | :---: |
-| 1x Raw Porkchop | 1x Animal Fat | 3 | Any |
-| 1x Raw Beef | 1x Animal Fat | 3 | Any |
-| 1x Raw Mutton | 1x Animal Fat | 3 | Any |
-| 2x Rotten Flesh | 1x Animal Fat | 4 | Any |
+| 1x Raw Porkchop | **2x Animal Fat** | 4 | Any |
+| 1x Raw Meat (Beef, Mutton, Chicken, Rabbit, Cod, Salmon) | **1x Animal Fat** | 4 | Any |
+| 2x Rotten Flesh | **1x Animal Fat** | 4 | Any |
+
+---
 
 ## Uses
 
-* **[Soap](Soap)**: Combined in a heated **[Crucible](Crucible)** with Quicklime and a Water Bucket to formulate Soap bars.
+* **[Soap](Soap)**: Saponified in a heated **[Crucible](Crucible)** alongside [Ash](Ash) (2x Animal Fat + 2x Ash ➔ 2x Soap).
+* **[Liquid Explosive](Explosive-Liquid)**: Distilled in an **[Alembic](Alembic)** alongside [Sulfuric Acid](Sulfuric-Acid) and [Nitric Acid](Nitric-Acid) into a [Tinted Glass Bottle](Tinted-Glass-Bottle).

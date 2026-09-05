@@ -17,8 +17,8 @@
 
 ## Synthesis
 
-Distilled in an **[Alembic](Alembic)** with an adjacent Tinted Glass Bottle:
+Distilled in an **[Alembic](Alembic)** with an adjacent [Tinted Glass Bottle](Tinted-Glass-Bottle):
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x Gunpowder + 1x [Nitric Acid](Nitric-Acid) + 1x [Sulfuric Acid](Sulfuric-Acid) | 12s (240t) | **1x Liquid Explosive** (In Tinted Bottle) |
+| **[Alembic](Alembic)** | 1x [Sulfuric Acid](Sulfuric-Acid) + 1x [Nitric Acid](Nitric-Acid) + 1x [Animal Fat](Animal-Fat) | 10s (200t) | **1x Liquid Explosive** (In Tinted Bottle) |

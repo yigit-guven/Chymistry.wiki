@@ -14,12 +14,12 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Niter Dust](Niter-Dust) + 1x [Elixir of Vitriol](Elixir-of-Vitriol) | 10s (200t) | **1x Nitric Acid Bottle** |
+| **[Alembic](Alembic)** | 1x [Sulfuric Acid](Sulfuric-Acid) + 1x [Niter Dust](Niter-Dust) | 10s (200t) | **1x Nitric Acid Bottle** |
 
 ---
 
 ## Uses
 
-* **[Silver Sludge](Silver-Sludge)**: Reacted with Raw Iron in a **[Crucible](Crucible)** to leach silver.
+* **[Silver Sludge](Silver-Sludge)**: Reacted with [Copper Dust](Copper-Dust) in a **[Crucible](Crucible)** to leach silver.
 * **[Gold Solvent](Gold-Solvent)**: Combined with [Hydrochloric Acid](Hydrochloric-Acid) in a **[Crucible](Crucible)**.
-* **[Liquid Explosive](Explosive-Liquid)**: Distilled in an **[Alembic](Alembic)** alongside [Sulfuric Acid](Sulfuric-Acid) and Gunpowder.
+* **[Liquid Explosive](Explosive-Liquid)**: Distilled in an **[Alembic](Alembic)** alongside [Sulfuric Acid](Sulfuric-Acid) and [Animal Fat](Animal-Fat).

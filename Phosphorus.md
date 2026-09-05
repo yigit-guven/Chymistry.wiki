@@ -14,7 +14,7 @@ Distilled in an **[Alembic](Alembic)**:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 4x Bone Meal + 1x Sand | 10s (200t) | **1x Phosphorus** |
+| **[Alembic](Alembic)** | 1x [Sulfuric Acid](Sulfuric-Acid) + 16x Bone Meal | 10s (200t) | **1x Phosphorus** |
 
 ---
 

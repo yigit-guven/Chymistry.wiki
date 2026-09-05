@@ -33,7 +33,9 @@ Carrying Blast-Proof Cement allows players to neutralize primed explosives and h
 
 Blast-Proof Cement can be synthesized in multiple ways:
 
-1. **[Crucible](Crucible) Slurry Synthesis**:
-   * 1x [Quicklime](Quicklime) + 1x Sand + 1x Gravel + 1x Water Bucket ➔ **2x Blast-Proof Cement** (15 to 90 Heat, 10s). Returns empty bucket.
-2. **Bulk Crafting**:
-   * 4x Quicklime + 2x Sand + 2x Gravel + 1x Water Bucket in crafting table ➔ **4x Blast-Proof Cement**.
+1. **Standard Shapeless Crafting**:
+   * 1x [Quicklime](Quicklime) + 1x Sand + 1x Water Bucket ➔ **2x Blast-Proof Cement** (returns empty bucket).
+2. **Bulk Shapeless Crafting**:
+   * 4x [Quicklime](Quicklime) + 4x Sand + 1x Water Bucket ➔ **8x Blast-Proof Cement** (returns empty bucket).
+3. **[Crucible](Crucible) Slurry Synthesis**:
+   * 2x [Quicklime](Quicklime) + 2x Sand + 1x Water Bucket ➔ **4x Blast-Proof Cement** (20 to 1500 Heat, 10s, returns empty bucket).

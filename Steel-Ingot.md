@@ -14,4 +14,4 @@ Smelted in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Crucible](Crucible)** | 1x Iron Ingot + 1x Coal + 1x [Ash](Ash) | 35 to 200 Heat | 15s (300t) | **1x Steel Ingot** |
+| **[Crucible](Crucible)** | 1x Iron Ingot + 1x Charcoal | 30 to 1500 Heat | 10s (200t) | **1x Steel Ingot** |

@@ -10,11 +10,10 @@
 
 ## Acquisition
 
-Submerge an **Iron Ingot** into a water-filled **[Cauldron](Cauldron)**:
-
-| Station | Input | Water Cost | Time | Output |
-| :--- | :--- | :---: | :---: | :--- |
-| **[Cauldron](Cauldron)** | 1x Iron Ingot | 1 Level | 10s (200t) | **1x Rust Powder** |
+1. **[Cauldron Chemistry](Cauldron)**:
+   * Submerge an **Iron Ingot** into a water-filled Cauldron (costs 1 water level, 10s / 200t) ➔ **1x Rust Powder**.
+2. **[Alembic](Alembic) Distillation**:
+   * Distilling a **[Green Crystal](Green-Crystal)** into [Sulfuric Acid](Sulfuric-Acid) leaves **1x Rust Powder** as solid residue in the retort.
 
 ---
 

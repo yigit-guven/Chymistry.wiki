@@ -14,11 +14,14 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 3x Apple + 1x Sugar | 12s (240t) | **1x Alcohol Bottle** |
+| **[Alembic](Alembic)** | 1x [Berry Essence](Berry-Essence) | 10s (200t) | **1x Alcohol Bottle** |
 
 ---
 
 ## Uses
 
-* **[Disinfectant](Disinfectant)**: Distilled in an **[Alembic](Alembic)** alongside Quicklime and Sea Salt.
-* **[Cyan Dye Composting](Cyan-Dye-Composter)**: Added to a Level 7 Composter alongside Raw Copper to produce 2x Cyan Dye. Returns the Reinforced Glass Bottle.
+* **[Disinfectant](Disinfectant)**: Distilled in an **[Alembic](Alembic)** with Rotten Flesh.
+* **[Vigor Potion](Vigor-Potion)**: Distilled in an **[Alembic](Alembic)** with Berry Essence into a Tinted Glass Bottle.
+* **[Repellent Base](Repellent-Base)**: Distilled in an **[Alembic](Alembic)** with a Ghast Tear and Nether Wart.
+* **[Elixir of Vitriol](Elixir-of-Vitriol)**: Formulated in a **[Crucible](Crucible)** with Herbs, Sulfuric Acid Bottle, and Tinted Glass Bottle.
+* **[Cyan Dye Composting](Cyan-Dye-Composter)**: Added to a Level 7 Composter alongside Raw Copper to produce 2x Cyan Dye (returns the Reinforced Glass Bottle).

@@ -5,17 +5,25 @@
 Ash is an item dropped when blocks in the world are destroyed by fire.
 
 ## Acquisition
-Generated via the mod's custom `checkBurnOut` logic on `FireBlock` ([Incineration](Incineration)):
 
-![Ash Burning Recipe](images/recipe_ash.png)
+1. **Incineration ([Incineration](Incineration))**:
+   * When a block in the `#minecraft:logs` tag is completely destroyed by fire, it has a **70% chance** to drop 1x Ash.
+2. **Alembic Distillation Byproduct ([Alembic](Alembic))**:
+   * Distilling **Sweet Berries** into [Berry Essence](Berry-Essence) yields **1x Ash**.
+   * Distilling **Charcoal** into [Creosote Oil](Creosote-Oil) yields **1x Ash**.
 
-* **Recipe:** When a block in the `#minecraft:logs` tag is completely destroyed by fire, it has a **70% chance** to drop 1 Ash.
+---
 
 ## Entity Properties
-Ash item entities have custom despawn parameters:
+Ash item entities generated via in-world fire have custom despawn parameters:
 * **Lifespan:** The dropped entity will despawn in exactly 30 seconds (600 ticks).
-* **Proximity Limit:** The entity will only spawn if a player is within 64 blocks of the fire when the burnout occurs. (This can be toggled via the server config `require_player_for_ash`).
-* The dropped entity is invulnerable to damage (e.g. fire/lava).
+* **Proximity Limit:** The entity will only spawn if a player is within 64 blocks of the fire when the burnout occurs (configurable via `require_player_for_ash`).
+* The dropped entity is invulnerable to fire/lava damage.
+
+---
 
 ## Usage
-Ash is used in [Production Composting](Production-Composting). Right-clicking a completely full **Level 7 Composter** with Ash will transform it into a Niter Soil Composter, which yields [Niter Dust](Niter-Dust) when right-clicked (or broken).
+
+* **[Production Composting](Production-Composting)**: Right-clicking a full **Level 7 Composter** with Ash transforms it into a [Niter Soil Composter](Niter-Soil-Composter).
+* **[Soap](Soap)**: Saponified with [Animal Fat](Animal-Fat) in a heated **[Crucible](Crucible)**.
+* **[Reinforced Glass](Reinforced-Glass)**: Vitrified with [Quicklime](Quicklime) and Sand in a heated **[Crucible](Crucible)**.

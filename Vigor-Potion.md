@@ -18,8 +18,8 @@
 
 ## Synthesis
 
-Distilled in an **[Alembic](Alembic)** with an adjacent Tinted Glass Bottle:
+Distilled in an **[Alembic](Alembic)** with an adjacent [Tinted Glass Bottle](Tinted-Glass-Bottle):
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Berry Essence](Berry-Essence) + 1x Honey Bottle + 1x Golden Carrot | 10s (200t) | **1x Vigor Potion** (In Tinted Bottle) |
+| **[Alembic](Alembic)** | 1x [Alcohol Bottle](Alcohol-Bottle) + 1x [Berry Essence](Berry-Essence) | 10s (200t) | **1x Vigor Potion** (In Tinted Bottle) |

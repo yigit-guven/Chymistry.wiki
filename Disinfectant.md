@@ -26,4 +26,4 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle:
 
 | Station | Inputs | Time | Output |
 | :--- | :--- | :---: | :--- |
-| **[Alembic](Alembic)** | 1x [Alcohol Bottle](Alcohol-Bottle) + 1x [Quicklime](Quicklime) + 1x [Sea Salt](Sea-Salt) | 10s (200t) | **1x Disinfectant** (In Glass Bottle) |
+| **[Alembic](Alembic)** | 1x [Alcohol Bottle](Alcohol-Bottle) + 1x Rotten Flesh | 10s (200t) | **1x Disinfectant** (In Glass Bottle) |
