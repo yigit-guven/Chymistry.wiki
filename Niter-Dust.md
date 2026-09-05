@@ -2,19 +2,20 @@
 
 **Item ID:** `chymistry:niter_dust`
 
-Niter Dust is an item registered by the mod. 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/niter_dust.png" width="48" style="image-rendering: pixelated;">
+</div>
 
 ## Acquisition
-Niter Dust is obtained through [Production Composting](Production-Composting). By right-clicking a completely full **Level 7 Composter** with **[Ash](Ash)**, it converts into a Niter Soil Composter which yields Niter Dust when right-clicked (or broken).
+
+Right-click a Level 7 Composter with **[Ash](Ash)** to create a **[Niter Soil Composter](Niter-Soil-Composter)**, then harvest.
+
+---
 
 ## Uses
 
-* **Gunpowder**: Pulverized in **[The Mortar](Mortar)** alongside Charcoal and Sulfur:
-  * **Recipe:** 1x Sulfur (`minecraft:sulfur`), 1x Charcoal, 5x Niter Dust
-  * **Click Speed:** Slow *(Explodes if clicked too rapidly!)*
-  * **Presses Required:** 5
-  * **Yield:** 7x Gunpowder
-* **[Nitric Acid](Nitric-Acid)**: Distilled in an **[Alembic](Alembic)** alongside [Sulfuric Acid](Sulfuric-Acid) into a [Reinforced Glass Bottle](Reinforced-Glass-Bottle).
-* **[Freezing Powder](Freezing-Powder)**: Reacted with Snowballs or a Snow Block in a cryogenic **[Crucible](Crucible)**.
-* **[Storm Powder](Storm-Powder)**: Pulverized in **[The Mortar](Mortar)** alongside [Sea Salt](Sea-Salt) at rapid click tempo.
-* **[Super Fertilizer](Super-Fertilizer)**: Added to a [Niter Soil Composter](Niter-Soil-Composter) alongside Ash and Bone Meal.
+* **Gunpowder**: Ground in a **[Mortar](Mortar)** (1x Sulfur, 1x Charcoal, 5x Niter Dust).
+* **[Nitric Acid](Nitric-Acid)**
+* **[Freezing Powder](Freezing-Powder)**
+* **[Storm Powder](Storm-Powder)**
+* **[Super Fertilizer](Super-Fertilizer)**

@@ -1,7 +1,5 @@
 # The Alembic
 
-The **Alembic** is an advanced two-block tall distillation and condensation apparatus utilized for fractional distillation, acid synthesis, and essence extraction.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/alcohol_bottle.png" width="64" style="image-rendering: pixelated;">
 </div>

@@ -2,21 +2,21 @@
 
 **Block ID:** `chymistry:quicklime`
 
-Quicklime is a solid block registered by the mod. 
-
 ## Acquisition
-Quicklime is crafted by processing standard Stone (`minecraft:stone`) inside a vanilla **Blast Furnace**.
+
+Processing Stone (`minecraft:stone`) in a **Blast Furnace**:
 
 ![Quicklime Blasting Recipe](images/recipe_quicklime.png)
 
-* Yields 1 Quicklime and 0.1 XP per stone block.
-
 ## Properties
-* Copies properties directly from Stone.
-* Has a hardness of 1.2 and blast resistance of 6.0.
-* Requires the correct tool (Pickaxe) to drop itself when mined.
+
+* Blast resistance: 6.0
+* Harvest tool: Pickaxe
+
+---
 
 ## Variants
+
 Quicklime can be stonecut or crafted into structural variants:
 
 ### Quicklime Stairs (`chymistry:quicklime_stairs`)
@@ -35,5 +35,5 @@ Quicklime can be stonecut or crafted into structural variants:
 
 ## Uses
 
-* **[Blast-Proof Cement](Blast-Proof-Cement)**: Combined with Sand and a Water Bucket in crafting grids or heated Crucibles.
-* **[Reinforced Glass](Reinforced-Glass)**: Vitrified with [Ash](Ash) and Sand in a heated **[Crucible](Crucible)**.
+* **[Blast-Proof Cement](Blast-Proof-Cement)**
+* **[Reinforced Glass](Reinforced-Glass)**

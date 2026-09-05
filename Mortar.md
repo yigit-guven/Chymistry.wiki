@@ -1,7 +1,5 @@
 # The Mortar
 
-The **Mortar & Pestle** is an interactive crafting station utilized for processing and pulverizing materials into intermediate components, dusts, and compounds.
-
 ![Mortar Crafting Recipe](images/recipe_mortar_crafting.png)
 
 ## Mechanics

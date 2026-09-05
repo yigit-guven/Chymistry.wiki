@@ -2,15 +2,13 @@
 
 **Item ID:** `chymistry:gold_solvent_bottle`
 
-**Gold Solvent** is a fuming alchemical mixture of nitric and hydrochloric acid (analogous to *Aqua Regia*) engineered to dissolve noble metals.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/gold_solvent_bottle.png" width="48" style="image-rendering: pixelated;">
 </div>
 
-## Synthesis
+## Acquisition
 
-Synthesized in a **[Crucible](Crucible)** inside a [Reinforced Glass Bottle](Reinforced-Glass-Bottle):
+Synthesized in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |
@@ -20,4 +18,4 @@ Synthesized in a **[Crucible](Crucible)** inside a [Reinforced Glass Bottle](Rei
 
 ## Uses
 
-* **[Purified Gold Dust](Purified-Gold-Dust)**: Reacted with Raw Gold inside a heated **[Crucible](Crucible)** (20 to 1500 Heat) to extract 2x Purified Gold Dust.
+* **[Purified Gold Dust](Purified-Gold-Dust)**

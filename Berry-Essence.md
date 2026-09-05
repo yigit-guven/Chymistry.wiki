@@ -2,8 +2,6 @@
 
 **Item ID:** `chymistry:berry_essence`
 
-**Berry Essence** is a concentrated herbal botanical syrup extracted from ripe sweet berries.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/berry_essence.png" width="48" style="image-rendering: pixelated;">
 </div>
@@ -14,11 +12,11 @@ Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle:
 
 | Station | Inputs | Time | Output | Solid Byproduct |
 | :--- | :--- | :---: | :--- | :--- |
-| **[Alembic](Alembic)** | 1x Sweet Berries | 10s (200t) | **1x Berry Essence** (In Glass Bottle) | 1x [Ash](Ash) |
+| **[Alembic](Alembic)** | 1x Sweet Berries | 10s (200t) | **1x Berry Essence** | 1x [Ash](Ash) |
 
 ---
 
 ## Uses
 
-* **[Alcohol Bottle](Alcohol-Bottle)**: Distilled in an **[Alembic](Alembic)** with an adjacent Reinforced Glass Bottle to produce refined alchemical alcohol.
-* **[Vigor Potion](Vigor-Potion)**: Distilled in an **[Alembic](Alembic)** alongside an Alcohol Bottle into a Tinted Glass Bottle.
+* **[Alcohol Bottle](Alcohol-Bottle)**
+* **[Vigor Potion](Vigor-Potion)**

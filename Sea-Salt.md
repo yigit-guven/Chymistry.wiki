@@ -2,15 +2,13 @@
 
 **Item ID:** `chymistry:sea_salt`
 
-**Sea Salt** is an evaporated mineral salt harvested from natural oceans.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/sea_salt.png" width="48" style="image-rendering: pixelated;">
 </div>
 
 ## Acquisition
 
-Smelting a **[Sea Water Bucket](Sea-Water-Bucket)** in a standard Furnace yields Sea Salt and returns an empty Iron Bucket:
+Smelting a **[Sea Water Bucket](Sea-Water-Bucket)** in a Furnace:
 
 | Furnace Input | Cooking Time | Output | Remainder |
 | :--- | :---: | :--- | :--- |
@@ -20,5 +18,5 @@ Smelting a **[Sea Water Bucket](Sea-Water-Bucket)** in a standard Furnace yields
 
 ## Uses
 
-* **[Hydrochloric Acid](Hydrochloric-Acid)**: Distilled in an **[Alembic](Alembic)** with [Sulfuric Acid](Sulfuric-Acid).
-* **[Storm Powder](Storm-Powder)**: Pulverized in a **[Mortar](Mortar)** alongside [Niter Dust](Niter-Dust).
+* **[Hydrochloric Acid](Hydrochloric-Acid)**
+* **[Storm Powder](Storm-Powder)**

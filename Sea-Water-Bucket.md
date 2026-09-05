@@ -2,13 +2,16 @@
 
 **Item ID:** `chymistry:sea_water_bucket`
 
-The Sea Water Bucket is a fluid container item.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/sea_water_bucket.png" width="48" style="image-rendering: pixelated;">
+</div>
 
 ## Acquisition
-To obtain a Sea Water Bucket, a player must use a standard empty **Bucket** (`minecraft:bucket`) on a Water source block located within an **Ocean biome** (any biome tagged with `#minecraft:is_ocean`). Doing this successfully will fill the bucket with Sea Water instead of standard water.
 
-## Mechanics
-* Acts identically to a standard Water Bucket.
-* When used, it places standard Minecraft Water (`minecraft:water`).
-* When used in crafting, it leaves an empty Bucket (`minecraft:bucket`) in the crafting grid.
-* Max stack size is 1.
+Using an empty Bucket (`minecraft:bucket`) on a Water source block within any Ocean biome (`#minecraft:is_ocean`).
+
+---
+
+## Uses
+
+* **[Sea Salt](Sea-Salt)**: Smelt in a Furnace to yield Sea Salt (returns empty bucket).

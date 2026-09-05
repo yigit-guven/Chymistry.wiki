@@ -2,21 +2,25 @@
 
 **Item ID:** `chymistry:tinted_glass_bottle`
 
-The Tinted Glass Bottle is an item registered by the mod. 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/tinted_glass_bottle.png" width="48" style="image-rendering: pixelated;">
+</div>
 
 ## Acquisition
-Crafted in a Crafting Table using standard Tinted Glass (`minecraft:tinted_glass`) in a standard glass bottle "V" shape.
+
+Crafted using Tinted Glass (`minecraft:tinted_glass`):
 
 ![Tinted Glass Bottle Recipe](images/recipe_tinted_glass_bottle.png)
 
-* **Yield:** 3x Tinted Glass Bottle.
+* **Yield:** 3x Tinted Glass Bottle
+
+---
 
 ## Mechanics
 
-* **In-World Placement**: Can be placed directly on the ground as a 3D block.
-* **Alembic Condenser**: When placed adjacent to an active **[Alembic](Alembic)**, it collects volatile distillates:
+* **Placement**: Can be placed on the ground as a block.
+* **Alembic Condenser**: When placed adjacent to an **[Alembic](Alembic)**, it collects distillates:
   * **[Liquid Explosive](Explosive-Liquid)**
   * **[Vigor Potion](Vigor-Potion)**
   * **[Defoliant Potion](Defoliant-Potion)**
-* **Crucible Formulation**: Acts as the vessel container for brewing **[Elixir of Vitriol](Elixir-of-Vitriol)** in a Crucible.
-* **Potion Consumption Return**: Returned to the player upon drinking an [Elixir of Vitriol](Elixir-of-Vitriol), [Vigor Potion](Vigor-Potion), or [Defoliant Potion](Defoliant-Potion).
+* **Crucible**: Container for **[Elixir of Vitriol](Elixir-of-Vitriol)**.

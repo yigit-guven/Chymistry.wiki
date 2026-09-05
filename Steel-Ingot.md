@@ -2,8 +2,6 @@
 
 **Item ID:** `chymistry:steel_ingot`
 
-The **Steel Ingot** is a carbon-hardened iron alloy produced through high-temperature crucible smelting.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/steel_ingot.png" width="48" style="image-rendering: pixelated;">
 </div>

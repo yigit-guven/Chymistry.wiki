@@ -2,30 +2,22 @@
 
 **Item ID:** `chymistry:soap`
 
-**Soap** is a crafted bar of alkali-saponified detergent used in [Soap Bleaching](Soap-Bleaching).
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/soap.png" width="48" style="image-rendering: pixelated;">
 </div>
 
-## Properties
+## Mechanics
 
 * **Durability**: 64 uses.
-* **Function**: Strips dyes and pigments from blocks and items, restoring them to white or natural states.
+* **In-World**: Right-click placed dyed blocks to bleach them to white.
+* **Crafting**: Combine with dyed items in a crafting grid to bleach them (uses 1 durability).
+* **[Potion of Immunity](Potion-of-Immunity)**: Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle.
 
 ---
 
-## Usage
+## Acquisition
 
-* **In-World**: Right-click any placed dyed block (Wool, Concrete, Terracotta, Glass, Shulker Boxes, Candles) to bleach it directly.
-* **Crafting**: Place Soap and any dyed item into a crafting grid to extract the bleached item while preserving the soap (minus 1 durability).
-* **[Potion of Immunity](Potion-of-Immunity)**: Distilled in an **[Alembic](Alembic)** with an adjacent Glass Bottle to brew the Potion of Immunity.
-
----
-
-## Synthesis
-
-Saponified in a heated **[Crucible](Crucible)**:
+Saponified in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |

@@ -1,7 +1,5 @@
 # Storm Ritual
 
-The **Storm Ritual** is an atmospheric alchemical process that exploits thermal imbalance to condense local moisture and summon precipitation.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/storm_powder.png" width="48" style="image-rendering: pixelated;">
 </div>

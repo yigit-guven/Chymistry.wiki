@@ -1,7 +1,5 @@
 # Wood Treatment
 
-**Wood Treatment** is an alchemical preservation process that permanently confers complete fire immunity to wooden building blocks.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/creosote_oil.png" width="48" style="image-rendering: pixelated;">
 </div>

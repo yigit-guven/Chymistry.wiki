@@ -1,7 +1,5 @@
 # Production Composting
 
-**Production Composting** is the alchemical technique of chemically modifying the organic compost inside a full composter before it decomposes into standard bone meal.
-
 ## Process
 
 When a standard vanilla Composter reaches **Level 7** (completely filled with organic waste, just before converting to bone meal), players can introduce reagents to divert the composting reaction into specialized chemical blocks:
@@ -24,7 +22,6 @@ When a standard vanilla Composter reaches **Level 7** (completely filled with or
   3. **Bone Meal**
 * Once all three reagents are placed inside, the composter emits celebratory particles and transitions into a Super Fertilizer composter.
 * **Harvest:** Right-click with an empty hand to retrieve **1x [Super Fertilizer](Super-Fertilizer)**.
-* **Utility:** Super Fertilizer acts as a hyper-potent plant growth accelerator, fertilizing all crops in an expansive **5x5 area** in a single use.
 
 ---
 

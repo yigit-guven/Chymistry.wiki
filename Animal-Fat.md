@@ -2,11 +2,13 @@
 
 **Item ID:** `chymistry:animal_fat`
 
-Animal Fat is a rendered organic lipid used as a foundational reagent in biochemical and cleansing recipes.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/animal_fat.png" width="48" style="image-rendering: pixelated;">
+</div>
 
 ## Acquisition
 
-Animal Fat is acquired by processing animal meats or monster flesh in a **[Mortar & Pestle](Mortar)**:
+Processing meats or rotten flesh in a **[Mortar & Pestle](Mortar)**:
 
 | Input | Output | Presses | Speed |
 | :--- | :--- | :---: | :---: |
@@ -18,5 +20,5 @@ Animal Fat is acquired by processing animal meats or monster flesh in a **[Morta
 
 ## Uses
 
-* **[Soap](Soap)**: Saponified in a heated **[Crucible](Crucible)** alongside [Ash](Ash) (2x Animal Fat + 2x Ash ➔ 2x Soap).
-* **[Liquid Explosive](Explosive-Liquid)**: Distilled in an **[Alembic](Alembic)** alongside [Sulfuric Acid](Sulfuric-Acid) and [Nitric Acid](Nitric-Acid) into a [Tinted Glass Bottle](Tinted-Glass-Bottle).
+* **[Soap](Soap)**
+* **[Liquid Explosive](Explosive-Liquid)**

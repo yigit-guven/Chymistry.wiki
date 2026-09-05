@@ -1,7 +1,5 @@
 # The Crucible
 
-The **Crucible** is a high-temperature metallurgical and biochemical vessel used for alloy smelting, chemical synthesis, and atmospheric rituals.
-
 <div align="center">
   <img src="images/blocks/irontongs_carry_brickcrucible.png" width="96" style="image-rendering: pixelated;">
 </div>

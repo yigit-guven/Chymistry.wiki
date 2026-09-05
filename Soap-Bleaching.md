@@ -1,7 +1,5 @@
 # Soap Bleaching
 
-**Soap Bleaching** is a chemical cleansing mechanic in Chymistry that strips artificial dyes and pigments from blocks and items, restoring them to their uncolored or white baseline.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/soap.png" width="48" style="image-rendering: pixelated;">
 </div>

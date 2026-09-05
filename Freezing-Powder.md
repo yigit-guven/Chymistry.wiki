@@ -2,23 +2,20 @@
 
 **Item ID:** `chymistry:freezing_powder`
 
-**Freezing Powder** is an endothermic chemical powder capable of triggering instant phase-change crystallization.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/freezing_powder.png" width="48" style="image-rendering: pixelated;">
 </div>
 
-## Usage
+## Uses
 
-* **[Freezing Conversion](Freezing-Conversion)**:
-  * Right-click any **Water Source** block to instantly freeze it into **Blue Ice**.
-  * Right-click any **Lava Source** block to instantly solidify it into **Obsidian**.
+* Right-click Water source: freezes to **Blue Ice**.
+* Right-click Lava source: solidifies to **Obsidian**.
 
 ---
 
-## Synthesis
+## Acquisition
 
-Synthesized in a cryogenic **[Crucible](Crucible)** resting above Ice or Blue Ice:
+Synthesized in a **[Crucible](Crucible)**:
 
 | Station | Inputs | Temperature Range | Time | Output |
 | :--- | :--- | :---: | :---: | :--- |

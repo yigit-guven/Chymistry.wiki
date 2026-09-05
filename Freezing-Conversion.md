@@ -1,7 +1,5 @@
 # Freezing Conversion
 
-**Freezing Conversion** is an endothermic phase-change reaction enabled by **[Freezing Powder](Freezing-Powder)**.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigit-guven/Chymistry/26.2-neoforge/src/main/resources/assets/chymistry/textures/item/freezing_powder.png" width="48" style="image-rendering: pixelated;">
 </div>
