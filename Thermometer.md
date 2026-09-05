@@ -14,3 +14,12 @@
    * Carrying a Thermometer in inventory unlocks the temperature readout inside the Crucible container interface.
 3. **Tongs Integration**:
    * Carrying a Thermometer displays the internal temperature of any crucible held in **[Iron Tongs](Iron-Tongs)**.
+
+---
+
+## Crafting
+
+| Station | Recipe Pattern | Inputs | Output |
+| :---: | :---: | :--- | :--- |
+| **Crafting Table** | `G`<br>`R`<br>`C` | Top: 1x Glass<br>Middle: 1x Redstone<br>Bottom: 1x Copper Ingot | **1x Thermometer** |
+
